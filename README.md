@@ -26,4 +26,4 @@ To make this even more secure, we send new MultiPADs (encrypted with this system
 
 This has an interesting effect: even when an attacker gets your current pad pool, they can't decrypt old messages (this depends on how often pads are replaced it needs at least one new pad in the mix to break backward decryption).
 
-Also 
+Since linear Algebra is the main attack, we could send 10% random data so that it becomes extremly difficult to set up equations. 
