@@ -1,0 +1,9 @@
+/target
+*.encrypted
+*.meta.json
+test_pads/
+test_message.txt
+decrypted_msg.txt
+network_message.encrypted
+network_message.meta.json
+network_test.txt
